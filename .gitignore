@@ -1,0 +1,12 @@
+build/
+sdkconfig
+*.log
+*.pyc
+__pycache__/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
